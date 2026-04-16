@@ -18,6 +18,11 @@
   <!-- CSS -->
   {{ partialCached "head_css.html" "" "" }}
 
+  <!-- UMAMI -->
+  {{ if .Site.Params.Umami.Enabled -}}
+    <script async defer src="{{.Site.Params.Umami.Src}}" data-website-id="{{.Site.Params.Umami.DataWebsiteId}}"></script>
+  {{- end }}
+
   <!-- Icons -->
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144-precomposed.png">
   <link rel="shortcut icon" href="/favicon.png">
